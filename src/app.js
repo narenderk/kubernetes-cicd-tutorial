@@ -9,7 +9,7 @@ app.use(cors());
 let grades = [];
 
 app.get('/grades', (req, res) => {
-  console.log('Received GET request for grades sample');
+  console.log('Received GET request for grades sample ...');
   res.json(grades);
 });
 
